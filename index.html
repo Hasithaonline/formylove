@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f4efff">
-<title>A Surprise For My Love (D) ❤️</title>
+<title>A Surprise For Dinuli ❤️</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap');
 :root{--pink:#9b72e8;--deep:#7542c8;--pale:#f4efff;--ink:#392653}
@@ -84,6 +84,79 @@ button:disabled{opacity:.35;cursor:not-allowed}
 .gallery-foot{margin:13px 0 0;color:#987eb8;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px}
 @media(min-width:600px){.photo-tile{flex-basis:220px}.photo-tile img{height:175px}}
 
+
+/* RANDOM ROMANTIC THEMES */
+body[data-look="lavender"]{
+  --pink:#9b72e8;--deep:#7542c8;--pale:#f4efff;--ink:#392653;
+  background:radial-gradient(circle at top left,#e9ddff,transparent 42%),linear-gradient(135deg,#faf7ff,#e5d8ff);
+}
+body[data-look="rose"]{
+  --pink:#ed8eae;--deep:#c84c7c;--pale:#fff0f5;--ink:#613047;
+  background:radial-gradient(circle at top left,#ffe0eb,transparent 42%),linear-gradient(135deg,#fff5f8,#ffdce8);
+}
+body[data-look="midnight"]{
+  --pink:#a78bfa;--deep:#805ad5;--pale:#211a35;--ink:#f5eaff;
+  background:radial-gradient(circle at top left,#493366,transparent 45%),linear-gradient(135deg,#171326,#302044);
+}
+body[data-look="peach"]{
+  --pink:#f3a477;--deep:#d66b55;--pale:#fff3e9;--ink:#623c35;
+  background:radial-gradient(circle at top left,#ffe0c9,transparent 42%),linear-gradient(135deg,#fff8ef,#ffdfca);
+}
+body[data-look] h1,body[data-look] .reason,body[data-look] .note-text,
+body[data-look] .gallery-heading{color:var(--deep)}
+body[data-look] .primary{background:linear-gradient(135deg,var(--pink),var(--deep))}
+body[data-look] .card,body[data-look] .note-card,body[data-look] .story-gallery,
+body[data-look] .end{border-color:var(--pink)}
+body[data-look="midnight"] .card,body[data-look="midnight"] .note-card,
+body[data-look="midnight"] .story-gallery,body[data-look="midnight"] .end,
+body[data-look="midnight"] .intro-box{
+  background:#2b2140f2;color:#f5eaff;border-color:#8062b5;
+}
+body[data-look="midnight"] .sub,body[data-look="midnight"] .count,
+body[data-look="midnight"] .hint,body[data-look="midnight"] .gallery-intro,
+body[data-look="midnight"] .gallery-hint{color:#d0bce9}
+body[data-look="midnight"] .gallery-foot,body[data-look="midnight"] .photo-tile figcaption,
+body[data-look="midnight"] .memory-caption{color:#d8bfff}
+body[data-look="midnight"] .photo-tile{background:#38294f;border-color:#60477f}
+body[data-look="midnight"] .photo-tile img{background:#211a35}
+body[data-look="midnight"] .lyrics{background:#38294f;color:#e0caff}
+body[data-shape="soft"] .card,body[data-shape="soft"] .story-gallery{border-radius:35px}
+body[data-shape="round"] .card,body[data-shape="round"] .story-gallery{border-radius:18px}
+body[data-shape="dreamy"] .card,body[data-shape="dreamy"] .story-gallery{border-radius:45px 18px 45px 18px}
+
+
+/* Dinuli's interactive little universe */
+.magical-panel{position:relative;margin:24px 0;padding:23px 17px;border-radius:27px;background:#ffffffdf;border:1px solid #dccaff;box-shadow:0 13px 35px #6335a815;overflow:hidden}
+.magical-panel h2{font-family:'Cormorant Garamond',serif;font-size:31px;font-style:italic;color:var(--deep);margin:0 0 8px}
+.magical-panel .small-copy{font-size:12px;line-height:1.75;color:#896f9e;margin:0 0 15px}
+.magical-panel .reveal{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:23px;line-height:1.45;color:var(--deep);min-height:50px;margin:16px auto 5px;max-width:420px}
+.magic-box{display:block;margin:15px auto 8px;font-size:64px;background:none;border:0;filter:drop-shadow(0 8px 12px #7344b033);animation:giftFloat 3s ease-in-out infinite;padding:8px 22px}
+@keyframes giftFloat{50%{transform:translateY(-7px) rotate(3deg)}}
+.letter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.letter-button{background:linear-gradient(145deg,#fff,#f4edff);border:1px solid #dac9f2;border-radius:16px;padding:14px 9px;color:#714da0;min-height:86px;font-size:12px;font-weight:600;line-height:1.5;box-shadow:0 6px 14px #65418a0b}
+.letter-button span{display:block;font-size:25px;margin-bottom:6px}
+.letter-message{display:none;margin-top:15px;padding:17px;border-radius:16px;background:#f6efff;color:#69458e;font-size:13px;line-height:1.9}
+.letter-message.open{display:block;animation:appear .35s ease}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.universe{height:240px;position:relative;border-radius:22px;overflow:hidden;background:radial-gradient(circle at 50% 70%,#61468e,#26163f 78%);isolation:isolate;margin:15px 0 12px}
+.universe::before{content:'✦  ·   ✧    ·  ✦  ·   ✧  ·  ✦';position:absolute;inset:18px;color:#e4d1ff;font-size:18px;letter-spacing:16px;opacity:.65;line-height:3;pointer-events:none}
+.universe-photo{position:absolute;border-radius:50%;width:66px;height:66px;object-fit:cover;border:3px solid #e8d5ff;box-shadow:0 0 22px #d6b7ff80;cursor:pointer;padding:0;background:#fff;animation:orbitFloat 4s ease-in-out infinite}
+.universe-photo:nth-child(1){left:12%;top:14%}.universe-photo:nth-child(2){left:57%;top:10%;animation-delay:-1s}.universe-photo:nth-child(3){left:37%;top:38%;animation-delay:-2s}.universe-photo:nth-child(4){left:72%;top:57%;animation-delay:-1.4s}.universe-photo:nth-child(5){left:12%;top:64%;animation-delay:-2.8s}.universe-photo:nth-child(6){left:68%;top:31%;animation-delay:-.5s}
+@keyframes orbitFloat{50%{transform:translateY(-8px)}}
+.universe-caption{font-size:11px;color:#9276af;margin:8px 0 0}
+/* Keep existing carousel compact, but let each image open at full size */
+.photo-tile img{cursor:zoom-in}
+.photo-viewer{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:54px 15px 30px;background:#170f27eF;backdrop-filter:blur(8px)}
+.photo-viewer.open{display:flex}
+.photo-viewer img{display:block;max-width:100%;max-height:80vh;object-fit:contain;border-radius:12px;box-shadow:0 18px 60px #0007}
+.photo-viewer button{position:absolute;right:16px;top:12px;background:#fff;color:#503179;font-size:24px;line-height:1;padding:7px 13px}
+.daily-badge{display:inline-block;padding:7px 13px;border-radius:999px;background:#eee4ff;color:#7446ad;font-size:11px;margin-bottom:12px}
+body[data-look="midnight"] .magical-panel{background:#2b2140f2;border-color:#8062b5;color:#f5eaff}
+body[data-look="midnight"] .magical-panel .small-copy,body[data-look="midnight"] .universe-caption{color:#d0bce9}
+body[data-look="midnight"] .letter-button{background:#38294f;color:#e9d7ff;border-color:#60477f}
+body[data-look="midnight"] .letter-message{background:#38294f;color:#e9d7ff}
+@media(prefers-reduced-motion:reduce){.magic-box,.universe-photo{animation:none}}
+
 </style>
 </head>
 <body>
@@ -95,7 +168,7 @@ button:disabled{opacity:.35;cursor:not-allowed}
   <div class="intro-box">
     <span class="intro-heart">💝</span>
     <div class="section-label">A little surprise, made with love</div>
-    <h1 class="intro-title">Hey, My Love💗</h1>
+    <h1 class="intro-title">Hey, My Dinuli...</h1>
     <p class="intro-copy">I made something special just for you.<br>There are little surprises waiting inside. 🥹</p>
     <button class="primary open-gift" id="openGift">Open Your Gift 💗</button>
     <p class="photo-caption" style="margin:17px 0 0">Made with all my love, just for you ♡</p>
@@ -103,7 +176,7 @@ button:disabled{opacity:.35;cursor:not-allowed}
 </div>
 <div class="wrap">
   <div class="badge">A LITTLE GIFT, WITH A LOT OF LOVE 💗</div>
-  <h1>100 Reasons<br>Why I Love You, Dinuli..</h1>
+  <h1>100 Reasons<br>Why I Love You, Dinuli</h1>
   <p class="sub">Every little reason is just for you. Open them one by one… 🥺</p>
 
 
@@ -118,6 +191,51 @@ button:disabled{opacity:.35;cursor:not-allowed}
     </div>
   </section>
 
+
+  <section class="magical-panel" aria-label="Daily surprise">
+    <div class="section-label">A NEW LITTLE SURPRISE EACH DAY</div>
+    <h2>Today's Little Love Note ✨</h2>
+    <div class="daily-badge" id="dailyDate"></div>
+    <p class="reveal" id="dailyNote"></p>
+    <p class="small-copy">Come back another day for a new little note. ♡</p>
+  </section>
+
+  <section class="magical-panel" aria-label="Mystery box">
+    <div class="section-label">YOU NEVER KNOW WHAT'S INSIDE</div>
+    <h2>A Little Mystery Box 🎁</h2>
+    <p class="small-copy">Tap the gift for a different surprise each time.</p>
+    <button type="button" class="magic-box" id="mysteryBox" aria-label="Open a surprise">🎁</button>
+    <p class="reveal" id="mysteryResult" aria-live="polite">A tiny surprise is waiting for you…</p>
+  </section>
+
+  <section class="magical-panel" aria-label="Open when letters">
+    <div class="section-label">LETTERS FOR EVERY KIND OF DAY</div>
+    <h2>Open When… 💌</h2>
+    <p class="small-copy">Pick the letter you need right now.</p>
+    <div class="letter-grid">
+      <button class="letter-button" type="button" data-letter="miss"><span>💗</span>You Miss Me</button>
+      <button class="letter-button" type="button" data-letter="sad"><span>🌷</span>You're Feeling Sad</button>
+      <button class="letter-button" type="button" data-letter="smile"><span>☀️</span>You Need a Smile</button>
+      <button class="letter-button" type="button" data-letter="tired"><span>🌙</span>It's Been a Long Day</button>
+    </div>
+    <div class="letter-message" id="letterMessage" aria-live="polite"></div>
+  </section>
+
+  <section class="magical-panel" aria-label="Our little universe">
+    <div class="section-label">OUR MEMORIES AMONG THE STARS</div>
+    <h2>Our Little Universe 🌌</h2>
+    <p class="small-copy">Every little star holds a memory of us. Tap one to see it.</p>
+    <div class="universe">
+      <button type="button" class="universe-photo" data-full="memory-00.jpg" aria-label="View memory one"><img src="memory-00.jpg" alt="Our first memory" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></button>
+      <button type="button" class="universe-photo" data-full="memory-01.jpg" aria-label="View memory two"><img src="memory-01.jpg" alt="Our second memory" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></button>
+      <button type="button" class="universe-photo" data-full="memory-02.jpg" aria-label="View memory three"><img src="memory-02.jpg" alt="Our third memory" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></button>
+      <button type="button" class="universe-photo" data-full="memory-03.jpg" aria-label="View memory four"><img src="memory-03.jpg" alt="Our fourth memory" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></button>
+      <button type="button" class="universe-photo" data-full="memory-04.jpg" aria-label="View memory five"><img src="memory-04.jpg" alt="Our fifth memory" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></button>
+      <button type="button" class="universe-photo" data-full="memory-06.jpg" aria-label="View memory six"><img src="memory-06.jpg" alt="Our sixth memory" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></button>
+    </div>
+    <p class="universe-caption">A little galaxy made from our memories ✨</p>
+  </section>
+
   <section class="story-gallery" aria-label="Our favourite memories">
     <div class="section-label">A LITTLE COLLECTION OF US ✨</div>
     <h2 class="gallery-heading">Our Little Universe</h2>
@@ -125,10 +243,10 @@ button:disabled{opacity:.35;cursor:not-allowed}
     <div class="photo-mosaic">
       <figure class="photo-tile"><img src="memory-00.jpg" alt="A close-up selfie together"><figcaption>My favourite place is right next to you ♡</figcaption></figure>
       <figure class="photo-tile"><img src="memory-01.jpg" alt="A happy moment together"><figcaption>Where every smile feels like home ♡</figcaption></figure>
-      <figure class="photo-tile"><img src="memory-02.jpg" alt="A lovely memory together"><figcaption>With my favourite person </figcaption></figure>
+      <figure class="photo-tile"><img src="memory-02.jpg" alt="A lovely memory together"><figcaption>My favourite kind of company</figcaption></figure>
       <figure class="photo-tile"><img src="memory-03.jpg" alt="A special moment together"><figcaption>Little moments, big love</figcaption></figure>
       <figure class="photo-tile"><img src="memory-04.jpg" alt="A sweet memory together"><figcaption>Laughing is better with you</figcaption></figure>
-      
+      <figure class="photo-tile"><img src="memory-06.jpg" alt="A beautiful memory together"><figcaption>One more memory for forever</figcaption></figure>
     </div>
     <p class="gallery-hint">← SWIPE TO SEE OUR MEMORIES →</p>
     <p class="gallery-foot">And my favourite chapter is still the one we're writing… ❤️</p>
@@ -398,6 +516,92 @@ for (let i = 0; i < 9; i++) {
   s.style.fontSize = (14 + Math.random() * 20) + 'px';
   document.body.appendChild(s);
 }
+
+// Choose a fresh romantic look each time the page is opened.
+// The next visit will not repeat the previous theme or card shape.
+(function applyRandomLook(){
+  const themes = ["lavender","rose","midnight","peach"];
+  const shapes = ["soft","round","dreamy"];
+
+  function chooseNew(list, key){
+    let previous = "";
+    try { previous = localStorage.getItem(key) || ""; } catch(e) {}
+    const choices = list.filter(value => value !== previous);
+    const selected = choices[Math.floor(Math.random() * choices.length)] || list[0];
+    try { localStorage.setItem(key, selected); } catch(e) {}
+    return selected;
+  }
+
+  document.body.dataset.look = chooseNew(themes, "dinuliLastTheme");
+  document.body.dataset.shape = chooseNew(shapes, "dinuliLastShape");
+})();
+
+
+// Surprise experiences: no internet connection required.
+(function(){
+  const dailyMessages = [
+    'Your smile is my favourite little sunshine. ☀️',
+    'Every memory with you is a treasure to me. 💜',
+    'I hope today brings you something beautiful. 🌷',
+    'You make even ordinary days feel special. ✨',
+    'There are so many little things I adore about you. 💗',
+    'I am cheering for you, always. 🌟',
+    'A little reminder: you mean so much to me. ♡',
+    'My favourite moments are the ones we share. 💌',
+    'I hope you find a reason to smile today. 🌸',
+    'Thank you for being part of my happiest memories. 💜',
+    'Another day, another reason to appreciate you. ✨',
+    'You make the world feel softer and brighter. 🌙'
+  ];
+  const now = new Date();
+  const localDay = [now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+  let dayNumber=0;
+  for (const char of localDay) dayNumber=(dayNumber*31+char.charCodeAt(0))>>>0;
+  document.getElementById('dailyNote').textContent=dailyMessages[dayNumber%dailyMessages.length];
+  document.getElementById('dailyDate').textContent=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+
+  const mysteries=[
+    'If I could save one sound, it would be your laughter. 💜',
+    'Surprise! You are the best part of so many of my days. ✨',
+    'I love the way our little moments become big memories. 💗',
+    'Your smile deserves a thousand happy tomorrows. 🌸',
+    'A secret: I still get excited to see your name pop up. 💌',
+    'I hope we make so many more wonderful memories together. ♡',
+    'Your kindness is one of my favourite things about you. 🌷',
+    'I am so grateful for every happy moment we share. 🌙'
+  ];
+  let lastMystery=-1;
+  document.getElementById('mysteryBox').addEventListener('click',()=>{
+    let next=Math.floor(Math.random()*(mysteries.length-(lastMystery<0?0:1)));
+    if(lastMystery>=0 && next>=lastMystery)next++;
+    lastMystery=next;
+    document.getElementById('mysteryResult').textContent=mysteries[next];
+  });
+  const letters={
+    miss:'Even when we are far apart, the memories we have made are still close. I am looking forward to the next time we get to laugh together. 💗',
+    sad:'You do not have to have a perfect day. Take your time, be gentle with yourself, and remember that you deserve kindness and care. 🌷',
+    smile:'Here is your little mission: think of the funniest moment we shared. I hope it brings a smile to your face, just like it does to mine. ☀️',
+    tired:'You have done enough for today. Rest, recharge, and remember how much your effort matters. I am proud of you. 🌙'
+  };
+  document.querySelectorAll('[data-letter]').forEach(button=>button.addEventListener('click',()=>{
+    const message=document.getElementById('letterMessage');
+    message.textContent=letters[button.dataset.letter];
+    message.classList.add('open');
+  }));
+  const viewer=document.getElementById('photoViewer');
+  const viewerImage=document.getElementById('viewerImage');
+  const closeViewer=()=>{viewer.classList.remove('open');viewer.setAttribute('aria-hidden','true');viewerImage.removeAttribute('src')};
+  document.querySelectorAll('.photo-tile img,.universe-photo').forEach(element=>element.addEventListener('click',()=>{
+    viewerImage.src=element.dataset.full||element.getAttribute('src');
+    viewer.classList.add('open');viewer.setAttribute('aria-hidden','false');
+    document.getElementById('closePhoto').focus();
+  }));
+  document.getElementById('closePhoto').addEventListener('click',closeViewer);
+  viewer.addEventListener('click',event=>{if(event.target===viewer)closeViewer()});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape')closeViewer()});
+})();
+
 </script>
+<div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Memory photo" aria-hidden="true"><button type="button" id="closePhoto" aria-label="Close photo">×</button><img id="viewerImage" alt="Our memory in full size"></div>
 </body>
 </html>
