@@ -175,6 +175,29 @@ body[data-look="midnight"] .letter-message{background:#38294f;color:#e9d7ff}
 body[data-look="midnight"] .star-message{background:#38294f;color:#e9d7ff}
 @media(prefers-reduced-motion:reduce){.love-star{animation:none}}
 
+
+/* EXTRA RANDOM ROMANTIC THEMES */
+body[data-look="ocean"]{
+  --pink:#70bde8;--deep:#2876b5;--pale:#eaf7ff;--ink:#24445f;
+  background:radial-gradient(circle at top left,#c8edff,transparent 42%),linear-gradient(135deg,#f4fbff,#cceaff);
+}
+body[data-look="starlight"]{
+  --pink:#b9a0ff;--deep:#7855d6;--pale:#f2edff;--ink:#342653;
+  background:radial-gradient(circle at top left,#e0d5ff,transparent 45%),linear-gradient(135deg,#faf7ff,#d9ccff);
+}
+body[data-look="mint"]{
+  --pink:#76cdb4;--deep:#32977c;--pale:#eafff6;--ink:#285448;
+  background:radial-gradient(circle at top left,#c8f5e4,transparent 42%),linear-gradient(135deg,#f5fffa,#ccefe0);
+}
+body[data-look="cherry"]{
+  --pink:#f49abf;--deep:#cb4d83;--pale:#fff0f7;--ink:#63334b;
+  background:radial-gradient(circle at top left,#ffd6e9,transparent 42%),linear-gradient(135deg,#fff7fb,#ffcfe4);
+}
+body[data-look="sunset"]{
+  --pink:#f6bd68;--deep:#d47b35;--pale:#fff7e8;--ink:#67452d;
+  background:radial-gradient(circle at top left,#ffe7ad,transparent 42%),linear-gradient(135deg,#fffaf0,#ffdfb5);
+}
+
 </style>
 </head>
 <body>
@@ -545,7 +568,7 @@ for (let i = 0; i < 9; i++) {
 // Choose a fresh romantic look each time the page is opened.
 // The next visit will not repeat the previous theme or card shape.
 (function applyRandomLook(){
-  const themes = ["lavender","rose","midnight","peach"];
+  const themes = ["lavender","rose","midnight","peach","ocean","starlight","mint","cherry","sunset"];
   const shapes = ["soft","round","dreamy"];
 
   function chooseNew(list, key){
